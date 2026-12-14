@@ -5,12 +5,6 @@
 
 Built with Rust and Slint.
 
-\</p>
-
-\<p align="center">   \<a href="[https://github.com/4M4RAmar/Launcher/releases/latest](https://github.com/4M4RAmar/Launcher/releases/latest)">     \<img src="[https://img.shields.io/github/v/release/4M4RAmar/Launcher?style=for-the-badge&color=blue](https://img.shields.io/github/v/release/4M4RAmar/Launcher?style=for-the-badge\&color=blue)" alt="Latest Release">   \</a>   \<a href="[https://github.com/4M4RAmar/Launcher/blob/main/LICENSE](https://github.com/4M4RAmar/Launcher/blob/main/LICENSE)">     \<img src="[https://img.shields.io/github/license/4M4RAmar/Launcher?style=for-the-badge](https://img.shields.io/github/license/4M4RAmar/Launcher?style=for-the-badge)" alt="License">   \</a>   \<a href="[https://github.com/4M4RAmar/Launcher](https://github.com/4M4RAmar/Launcher)">     \<img src="[https://img.shields.io/github/stars/4M4RAmar/Launcher?style=for-the-badge](https://img.shields.io/github/stars/4M4RAmar/Launcher?style=for-the-badge)" alt="GitHub Stars">   \</a> \</p>
-
-\<p align="center">   \<a href="[https://github.com/4M4RAmar/Launcher/releases/latest](https://github.com/4M4RAmar/Launcher/releases/latest)">Download\</a> ·   \<a href="#features">Features\</a> ·   \<a href="#installation">Installation\</a> ·   \<a href="#about-the-project">About\</a> ·   \<a href="#roadmap">Roadmap\</a> \</p>
-
 ---
 
 ## Overview
