@@ -1,7 +1,6 @@
 # Launcher
 
-\<p align="center">
-&#x20; \*\*A Windows application installer and system management tool.\*\*
+A Windows application installer and system management tool.
 
 Built with Rust and Slint.
 
@@ -15,9 +14,6 @@ Instead of searching for applications individually, manually configuring Windows
 
 Built with **Rust** and **Slint**, the project combines application management, Windows configuration, hardware information, backups, profiles, and system transfer capabilities.
 
-\<p align="center">
-&#x20; \<img src="docs/screenshots/dashboard.png" alt="Launcher Dashboard" width="900">
-\</p>
 
 ## Features
 
@@ -190,11 +186,6 @@ If you find a problem or have an idea for a new feature, please open an issue:
 The Launcher source code is distributed under the MIT License.
 
 The project uses Slint for its graphical interface. Slint has separate licensing terms. See the [Slint licensing information](https://slint.dev/).
-
----
-
-\<p align="center">
-&#x20; \*\*Launcher\*\*
 
 One place to set up and manage your Windows PC.
 
