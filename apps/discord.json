@@ -1,0 +1,13 @@
+{
+  "name": "Discord",
+  "detect": "Discord",
+  "args": [
+    "-s"
+  ],
+  "source": {
+    "type": "url",
+    "url": "https://discord.com/api/downloads/distributions/app/installers/latest?channel=stable&platform=win&arch=x64",
+    "publisher": "Discord Inc."
+  },
+  "category": "Communication"
+}

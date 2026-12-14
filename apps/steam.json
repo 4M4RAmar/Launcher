@@ -1,0 +1,13 @@
+{
+  "name": "Steam",
+  "detect": "Steam",
+  "args": [
+    "/S"
+  ],
+  "source": {
+    "type": "url",
+    "url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+    "publisher": "Valve Corp."
+  },
+  "category": "Gaming"
+}

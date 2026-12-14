@@ -1,0 +1,12 @@
+{
+  "name": "Power plan",
+  "category": "Performance",
+  "source": {
+    "type": "setting",
+    "values": [],
+    "info": "Sleep and power mode.",
+    "risk": "A stronger mode uses more power.",
+    "recommended": null,
+    "open": "ms-settings:powersleep"
+  }
+}

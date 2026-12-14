@@ -1,0 +1,20 @@
+{
+  "name": "Xbox Game Bar on controller",
+  "category": "Gaming",
+  "source": {
+    "type": "setting",
+    "values": [
+      {
+        "key": "HKCU\\Software\\Microsoft\\GameBar",
+        "name": "UseNexusForGameBarEnabled",
+        "data": 1,
+        "off": 0,
+        "default": 1
+      }
+    ],
+    "info": "The Xbox button opens Game Bar.",
+    "risk": "Win+G still works.",
+    "recommended": null,
+    "open": ""
+  }
+}

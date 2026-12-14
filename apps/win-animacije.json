@@ -1,0 +1,20 @@
+{
+  "name": "Taskbar animations",
+  "category": "Appearance",
+  "source": {
+    "type": "setting",
+    "values": [
+      {
+        "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "name": "TaskbarAnimations",
+        "data": 1,
+        "off": 0,
+        "default": 1
+      }
+    ],
+    "info": "Icon animations on the taskbar.",
+    "risk": "Without them it feels faster but rougher.",
+    "recommended": null,
+    "open": ""
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Dark theme",
+  "category": "Appearance",
+  "source": {
+    "type": "setting",
+    "values": [
+      {
+        "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize",
+        "name": "AppsUseLightTheme",
+        "data": 0,
+        "off": 1,
+        "default": 1
+      },
+      {
+        "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize",
+        "name": "SystemUsesLightTheme",
+        "data": 0,
+        "off": 1,
+        "default": 1
+      }
+    ],
+    "info": "Dark colors for Windows and apps.",
+    "risk": "Looks only.",
+    "recommended": null,
+    "open": ""
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Background apps (Win 10)",
+  "category": "Privacy",
+  "source": {
+    "type": "setting",
+    "values": [
+      {
+        "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\BackgroundAccessApplications",
+        "name": "GlobalUserDisabled",
+        "data": 0,
+        "off": 1,
+        "default": 0
+      }
+    ],
+    "info": "Store apps run in the background.",
+    "risk": "Without it notifications and sync are delayed.",
+    "recommended": null,
+    "open": ""
+  }
+}

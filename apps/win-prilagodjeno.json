@@ -1,0 +1,20 @@
+{
+  "name": "Tailored experiences",
+  "category": "Privacy",
+  "source": {
+    "type": "setting",
+    "values": [
+      {
+        "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Privacy",
+        "name": "TailoredExperiencesWithDiagnosticDataEnabled",
+        "data": 1,
+        "off": 0,
+        "default": 1
+      }
+    ],
+    "info": "Tips and ads based on diagnostics.",
+    "risk": "Fewer personalised suggestions.",
+    "recommended": false,
+    "open": ""
+  }
+}

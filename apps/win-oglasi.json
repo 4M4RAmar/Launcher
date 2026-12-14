@@ -1,0 +1,20 @@
+{
+  "name": "Advertising ID",
+  "category": "Privacy",
+  "source": {
+    "type": "setting",
+    "values": [
+      {
+        "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo",
+        "name": "Enabled",
+        "data": 1,
+        "off": 0,
+        "default": 1
+      }
+    ],
+    "info": "Apps use an ID for targeted ads.",
+    "risk": "Ads stay, but are not personalised.",
+    "recommended": false,
+    "open": ""
+  }
+}

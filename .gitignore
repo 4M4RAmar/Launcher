@@ -1,0 +1,14 @@
+target/
+dist/
+downloads/
+logs/
+backups/
+export/
+import/
+profiles/
+icons/*.png
+icons/*.jpg
+pending.json
+settings-backup.json
+my-system.json
+*.zip

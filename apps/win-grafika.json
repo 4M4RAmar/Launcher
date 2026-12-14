@@ -1,0 +1,12 @@
+{
+  "name": "Graphics settings",
+  "category": "Gaming",
+  "source": {
+    "type": "setting",
+    "values": [],
+    "info": "Choose the graphics card per app.",
+    "risk": "You change it yourself.",
+    "recommended": null,
+    "open": "ms-settings:display-advancedgraphics"
+  }
+}

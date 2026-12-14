@@ -1,0 +1,32 @@
+name: build
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+permissions:
+  contents: write
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo test --locked
+      - run: cargo build --release --locked
+      - name: Package
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory dist/Launcher/icons | Out-Null
+          Copy-Item target/release/launcher.exe, target/release/launcher-ui.exe, README.md, LICENSE dist/Launcher
+          Copy-Item apps dist/Launcher/apps -Recurse
+          Compress-Archive dist/Launcher Launcher-windows-x64.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Launcher-windows-x64
+          path: Launcher-windows-x64.zip
+      - name: Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create $env:GITHUB_REF_NAME Launcher-windows-x64.zip --generate-notes

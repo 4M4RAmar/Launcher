@@ -1,0 +1,13 @@
+{
+  "name": "rustyfiles",
+  "detect": "rustyfiles",
+  "args": [
+    "--silent"
+  ],
+  "source": {
+    "type": "github",
+    "repo": "gelenmedya/rustyfiles",
+    "asset": "rustyfiles-win-Setup.exe"
+  },
+  "category": "Utilities"
+}

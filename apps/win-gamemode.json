@@ -1,0 +1,20 @@
+{
+  "name": "Game Mode",
+  "category": "Gaming",
+  "source": {
+    "type": "setting",
+    "values": [
+      {
+        "key": "HKCU\\Software\\Microsoft\\GameBar",
+        "name": "AutoGameModeEnabled",
+        "data": 1,
+        "off": 0,
+        "default": 1
+      }
+    ],
+    "info": "Windows gives games priority.",
+    "risk": "The effect depends on the PC and the game.",
+    "recommended": true,
+    "open": ""
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Transparency",
+  "category": "Appearance",
+  "source": {
+    "type": "setting",
+    "values": [
+      {
+        "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize",
+        "name": "EnableTransparency",
+        "data": 1,
+        "off": 0,
+        "default": 1
+      }
+    ],
+    "info": "Transparent taskbar and Start.",
+    "risk": "Turning it off helps weak graphics a little.",
+    "recommended": null,
+    "open": ""
+  }
+}

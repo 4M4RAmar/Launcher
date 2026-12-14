@@ -1,0 +1,20 @@
+{
+  "name": "Start menu suggestions",
+  "category": "Appearance",
+  "source": {
+    "type": "setting",
+    "values": [
+      {
+        "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "name": "SubscribedContent-338388Enabled",
+        "data": 1,
+        "off": 0,
+        "default": 1
+      }
+    ],
+    "info": "Windows suggests apps in Start.",
+    "risk": "Turning it off removes recommendations.",
+    "recommended": false,
+    "open": ""
+  }
+}

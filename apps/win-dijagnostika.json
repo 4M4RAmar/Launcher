@@ -1,0 +1,12 @@
+{
+  "name": "Diagnostics",
+  "category": "Privacy",
+  "source": {
+    "type": "setting",
+    "values": [],
+    "info": "How much data Windows sends.",
+    "risk": "You change it yourself.",
+    "recommended": null,
+    "open": "ms-settings:privacy-feedback"
+  }
+}

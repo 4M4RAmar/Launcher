@@ -1,0 +1,12 @@
+{
+  "name": "Location and permissions",
+  "category": "Privacy",
+  "source": {
+    "type": "setting",
+    "values": [],
+    "info": "Which apps see your location and more.",
+    "risk": "Some apps will not know where you are.",
+    "recommended": null,
+    "open": "ms-settings:privacy-location"
+  }
+}

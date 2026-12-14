@@ -1,0 +1,12 @@
+{
+  "name": "Brave",
+  "detect": "Brave",
+  "args": [],
+  "version_skip": 1,
+  "source": {
+    "type": "github",
+    "repo": "brave/brave-browser",
+    "asset": "BraveBrowserStandaloneSilentSetup.exe"
+  },
+  "category": "Browser"
+}

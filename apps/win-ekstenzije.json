@@ -1,0 +1,20 @@
+{
+  "name": "File extensions",
+  "category": "Explorer",
+  "source": {
+    "type": "setting",
+    "values": [
+      {
+        "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "name": "HideFileExt",
+        "data": 0,
+        "off": 1,
+        "default": 1
+      }
+    ],
+    "info": "Shows .exe, .jpg and so on.",
+    "risk": "Be careful when renaming.",
+    "recommended": true,
+    "open": ""
+  }
+}

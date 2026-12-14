@@ -1,0 +1,12 @@
+{
+  "name": "Startup apps",
+  "category": "Performance",
+  "source": {
+    "type": "setting",
+    "values": [],
+    "info": "Programs that start with Windows.",
+    "risk": "Fewer of them means a faster start.",
+    "recommended": null,
+    "open": "ms-settings:startupapps"
+  }
+}

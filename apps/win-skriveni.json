@@ -1,0 +1,20 @@
+{
+  "name": "Hidden files",
+  "category": "Explorer",
+  "source": {
+    "type": "setting",
+    "values": [
+      {
+        "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "name": "Hidden",
+        "data": 1,
+        "off": 2,
+        "default": 2
+      }
+    ],
+    "info": "Shows hidden folders.",
+    "risk": "Do not delete what you do not know.",
+    "recommended": null,
+    "open": ""
+  }
+}
